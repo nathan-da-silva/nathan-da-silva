@@ -31,6 +31,7 @@ Currently building production-ready applications at Crewfare.
 ![Gibraltar](https://img.shields.io/badge/Gibraltar-0A0A0A?style=for-the-badge)
 ![Brazil](https://img.shields.io/badge/Brazil-0A0A0A?style=for-the-badge)
 ![Azores](https://img.shields.io/badge/Azores-0A0A0A?style=for-the-badge)
+![USA](https://img.shields.io/badge/USA-0A0A0A?style=for-the-badge)
 
 ---
 
