@@ -6,11 +6,11 @@
 
 Full-Stack Developer from Portugal, building products for a global audience 🇵🇹
 
-I create fast, scalable digital products with a focus on performance, clean architecture, and exceptional user experiences.
+Building fast, scalable digital products with a focus on performance, clean architecture, and exceptional user experiences.
 
 Currently developing travel products used by customers around the world.
 
-Passionate about creating intuitive user experiences, scalable front-end architecture, and high-performance web applications.
+Passionate about intuitive user experiences, scalable architecture, and high-performance web applications.
 
 - 💬 Open to collaboration and meaningful product discussions  
 - ⚡ Coffee-powered ☕  
