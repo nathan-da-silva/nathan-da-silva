@@ -34,6 +34,7 @@ Passionate about intuitive user experiences, scalable software architecture, and
 ![Brazil](https://img.shields.io/badge/Brazil-0A0A0A?style=for-the-badge)
 ![Azores](https://img.shields.io/badge/Azores-0A0A0A?style=for-the-badge)
 ![USA](https://img.shields.io/badge/USA-0A0A0A?style=for-the-badge)
+![Costa Rica](https://img.shields.io/badge/Costa%20Rica-0A0A0A?style=for-the-badge)
 
 ---
 
