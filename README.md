@@ -4,13 +4,13 @@
 
 ### 🚀 About Me
 
-Full-Stack Developer from Portugal, building products for a global audience 🇵🇹
+Full-Stack Developer from Portugal, building products for a global audience. 🇵🇹
 
 Building fast, scalable digital products with a focus on performance, clean architecture, and exceptional user experiences.
 
 Currently developing travel products used by customers around the world.
 
-Passionate about intuitive user experiences, scalable architecture, and high-performance web applications.
+Passionate about intuitive user experiences, scalable software architecture, and high-performance web applications.
 
 - 💬 Open to collaboration and meaningful product discussions  
 - ⚡ Coffee-powered ☕  
