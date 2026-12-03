@@ -6,9 +6,9 @@
 
 **Full-Stack Developer | React, Next.js & WordPress | Performance & SEO**
 
-Full-Stack Developer based between Portugal 🇵🇹 and Brazil 🇧🇷, building scalable digital products for a global audience.
+Based between Portugal 🇵🇹 and Brazil 🇧🇷, I build scalable digital products and high-performance web applications for a global audience.
 
-I specialise in developing modern web applications, complex booking platforms, e-commerce experiences and high-performance websites — combining clean architecture, intuitive user experiences and reliable backend systems.
+I specialise in modern web applications, complex booking platforms, e-commerce experiences and custom websites — combining clean architecture, intuitive user experiences and reliable backend systems.
 
 From frontend interfaces to backend APIs, database architecture and deployment, I enjoy taking products from concept to production and continuously improving them along the way.
 
@@ -37,6 +37,8 @@ From frontend interfaces to backend APIs, database architecture and deployment, 
 | Performance & SEO | Core Web Vitals, Technical SEO, Optimisation |
 | Infrastructure | AWS, Docker, CloudFront, Deployment |
 | Integrations | Third-party APIs, Payment Gateways, Maps & Geolocation |
+
+---
 
 ### 🛠️ Tech Stack
 
