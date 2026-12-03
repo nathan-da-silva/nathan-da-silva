@@ -1,24 +1,52 @@
-<h1 align="left">Hi 👋, I'm Nathan Miguel da Silva</h1>
+# Hi 👋, I'm Nathan Miguel da Silva
 
 *Hey. Olá. Bonjour. Konnichiwa.*
 
 ### 🚀 About Me
 
-Full-Stack Developer from Portugal / Brazil, building products for a global audience. 🇵🇹🇧🇷
+**Full-Stack Developer | React, Next.js & WordPress | Performance & SEO**
 
-Building fast, scalable digital products with a focus on performance, clean architecture, and exceptional user experiences.
+Full-Stack Developer based between Portugal 🇵🇹 and Brazil 🇧🇷, building scalable digital products for a global audience.
 
-Currently developing travel products used by customers around the world.
+I specialise in developing modern web applications, complex booking platforms, e-commerce experiences and high-performance websites — combining clean architecture, intuitive user experiences and reliable backend systems.
 
-Passionate about intuitive user experiences, scalable software architecture, and high-performance web applications.
+From frontend interfaces to backend APIs, database architecture and deployment, I enjoy taking products from concept to production and continuously improving them along the way.
 
-- 💬 Open to collaboration and meaningful product discussions  
-- ⚡ Coffee-powered ☕  
-- 🌍 Travel enthusiast  
+- ⚛️ Building with React, Next.js, TypeScript & PHP
+- ⚡ Passionate about performance, Core Web Vitals & technical SEO
+- 🔌 Experienced in API development and third-party integrations
+- 🌍 Building digital products used by customers worldwide
+- 💬 Open to collaboration and meaningful product discussions
+- ☕ Coffee-powered developer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://silvawebdesigns.com/portfolio)
 [![Blog](https://img.shields.io/badge/Blog-0A0A0A?style=for-the-badge&logo=hashnode&logoColor=white)](https://silvawebdesigns.com/blog)
-[![Email](https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:nathan@silvawebdesigns.com)
+[![Email](https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:hello@silvawebdesigns.com)
+
+---
+
+### 💻 What I Do
+
+| Area | Expertise |
+|---|---|
+| Frontend Development | React, Next.js, TypeScript, JavaScript |
+| Backend Development | PHP 8+, Node.js, REST APIs |
+| CMS & E-commerce | WordPress, WooCommerce, Custom Integrations |
+| Database Management | MySQL, PostgreSQL |
+| UI & Styling | Tailwind CSS, SCSS, MUI |
+| Performance & SEO | Core Web Vitals, Technical SEO, Optimisation |
+| Infrastructure | AWS, Docker, CloudFront, Deployment |
+| Integrations | Third-party APIs, Payment Gateways, Maps & Geolocation |
+
+### 🛠️ Tech Stack
+
+**Languages & Frameworks**
+
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,php,wordpress)](https://skillicons.dev)
+
+**Databases, Styling & Tools**
+
+[![My Skills](https://skillicons.dev/icons?i=mysql,postgres,tailwind,sass,mui,docker,aws,git,github,figma,ps,ai)](https://skillicons.dev)
 
 ---
 
@@ -48,6 +76,4 @@ Passionate about intuitive user experiences, scalable software architecture, and
 
 ---
 
-### 🛠️ Tech Stack
-
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,php,postgres,mysql,tailwind,sass,docker,aws,git,figma,ps,ai)](https://skillicons.dev)
+*Building things that work beautifully, perform exceptionally, and make a difference.*
