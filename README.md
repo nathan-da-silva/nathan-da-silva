@@ -4,7 +4,7 @@
 
 ### 🚀 About Me
 
-Full-Stack Developer from Portugal, building products for a global audience. 🇵🇹
+Full-Stack Developer from Portugal / Brazil, building products for a global audience. 🇵🇹🇧🇷
 
 Building fast, scalable digital products with a focus on performance, clean architecture, and exceptional user experiences.
 
