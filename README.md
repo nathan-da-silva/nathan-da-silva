@@ -25,13 +25,13 @@ Passionate about intuitive user experiences, scalable software architecture, and
 ### ✈️ Travel
 
 ![Portugal](https://img.shields.io/badge/Portugal-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=00C853)
+![Brazil](https://img.shields.io/badge/Brazil-0A0A0A?style=for-the-badge)
 ![UK](https://img.shields.io/badge/UK-0A0A0A?style=for-the-badge)
 ![Italy](https://img.shields.io/badge/Italy-0A0A0A?style=for-the-badge)
 ![Switzerland](https://img.shields.io/badge/Switzerland-0A0A0A?style=for-the-badge)
 ![France](https://img.shields.io/badge/France-0A0A0A?style=for-the-badge)
 ![Spain](https://img.shields.io/badge/Spain-0A0A0A?style=for-the-badge)
 ![Gibraltar](https://img.shields.io/badge/Gibraltar-0A0A0A?style=for-the-badge)
-![Brazil](https://img.shields.io/badge/Brazil-0A0A0A?style=for-the-badge)
 ![Azores](https://img.shields.io/badge/Azores-0A0A0A?style=for-the-badge)
 ![USA](https://img.shields.io/badge/USA-0A0A0A?style=for-the-badge)
 ![Costa Rica](https://img.shields.io/badge/Costa%20Rica-0A0A0A?style=for-the-badge)
