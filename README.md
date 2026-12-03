@@ -24,8 +24,8 @@ Passionate about intuitive user experiences, scalable software architecture, and
 
 ### ✈️ Travel
 
-![Portugal](https://img.shields.io/badge/Portugal-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=00C853)
-![Brazil](https://img.shields.io/badge/Brazil-0A0A0A?style=for-the-badge)
+![Portugal](https://img.shields.io/badge/📍_Portugal-0A0A0A?style=for-the-badge)
+![Brazil](https://img.shields.io/badge/📍_Brazil-0A0A0A?style=for-the-badge)
 ![UK](https://img.shields.io/badge/UK-0A0A0A?style=for-the-badge)
 ![Italy](https://img.shields.io/badge/Italy-0A0A0A?style=for-the-badge)
 ![Switzerland](https://img.shields.io/badge/Switzerland-0A0A0A?style=for-the-badge)
